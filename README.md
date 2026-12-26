@@ -3,6 +3,8 @@
 [![storyflo-mcp MCP server](https://glama.ai/mcp/servers/Alisammour/storyflo-mcp/badges/card.svg)](https://glama.ai/mcp/servers/Alisammour/storyflo-mcp)
 [![storyflo-mcp MCP server score](https://glama.ai/mcp/servers/Alisammour/storyflo-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Alisammour/storyflo-mcp)
 [![smithery badge](https://smithery.ai/badge/ali-7ogs/storyflo)](https://smithery.ai/server/ali-7ogs/storyflo)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alisammour-storyflo-mcp-089164c3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alisammour-storyflo-mcp-089164c3)
+
 
 Official Model Context Protocol server for [**Storyflo**](https://www.storyflo.com) — curated audio news + daily briefings + the public Declassified library (FBI/CIA/NSA/NASA/DOJ/AARO releases) + market-linked story signals, all exposed as a callable surface for any LLM agent.
 
